@@ -1,0 +1,1 @@
+import{r as e}from"./index-Bwo-vLJW.js";var t=e;export{t as component};
