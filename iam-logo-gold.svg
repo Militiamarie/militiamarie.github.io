@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5E6A8"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#A67C2D"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="72" fill="#0A0706"/>
+  <rect x="32" y="32" width="448" height="448" rx="48" fill="none" stroke="url(#gold)" stroke-width="7"/>
+  <!-- Strong geometric Old English-inspired I -->
+  <path fill="url(#gold)" d="M196 148 h120 v28 h-46 v160 h46 v28 h-120 v-28 h46 V176 h-46 z"/>
+  <text x="256" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" letter-spacing="8" text-anchor="middle" fill="url(#gold)">I AM</text>
+  <text x="256" y="438" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="4" text-anchor="middle" fill="#B8A47A">MELITIAMARIE</text>
+</svg>
